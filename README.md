@@ -2,6 +2,10 @@
 
 [中文](#中文) | [English](#english)
 
+> **说明：** 本公开仓库仅包含产品介绍与截图，**不包含**应用程序源码。发布页上 GitHub 自动附带的 Source code 压缩包也只是这些文件。
+>
+> **Note:** This public repository contains product documentation and screenshots only — **not** the application source code. The Source code archives GitHub attaches to Releases are the same files.
+
 ![结界主界面 / Barrier home](screenshots/home.png)
 
 ---
